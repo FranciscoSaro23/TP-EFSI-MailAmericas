@@ -1,0 +1,11 @@
+.new-order-form input,
+.new-order-form select {
+  display: block;
+  margin-bottom: 0.5em;
+  width: 100%;
+  max-width: 300px;
+}
+
+.new-order-form button {
+  margin-right: 0.5em;
+}
